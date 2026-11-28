@@ -1,0 +1,8 @@
+PAGE_TITLE = "Agusan Marsh Conservation Analytics"
+GREEN = "#176B4D"
+DARK = "#123B2D"
+TEAL = "#0F766E"
+SAGE = "#8BAF91"
+GOLD = "#D6A84F"
+ORANGE = "#D97735"
+PALETTE = [GREEN, TEAL, SAGE, GOLD, ORANGE, "#7396A8"]
